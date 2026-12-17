@@ -1,0 +1,6 @@
+{
+  "name": "CODEVERSE – Future of Technology",
+  "description": "An ultra-premium Computer Science and Engineering learning platform featuring interactive 3D visuals, programming courses, AI and Machine Learning tracks, interactive quizzes, study materials, and student project showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
